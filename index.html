@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今天吃什么喵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paw-bg paw-bg-one">🐾</div>
+  <div class="paw-bg paw-bg-two">🐾</div>
+  <div class="paw-bg paw-bg-three">🐾</div>
+  <div class="fish fish-one">𓆝</div>
+  <div class="fish fish-two">𓆟</div>
+
+  <main class="app-shell">
+    <section class="hero">
+      <div class="cat-badge" aria-hidden="true">
+        <span class="cat-ear left"></span>
+        <span class="cat-ear right"></span>
+        <span class="cat-face">=^･ω･^=</span>
+      </div>
+      <div>
+        <p class="eyebrow">Miao Food Picker</p>
+        <h1>今天吃什么</h1>
+        <p class="hero-copy">交给软乎乎的猫猫转盘，帮你从纠结里轻轻跳出来。</p>
+      </div>
+    </section>
+
+    <section class="content-grid" aria-label="今天吃什么选择器">
+      <article class="panel food-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">猫猫菜单</p>
+            <h2>把想吃的都放进小碗里</h2>
+          </div>
+          <span class="tiny-cat" aria-hidden="true">ฅ^•ﻌ•^ฅ</span>
+        </div>
+
+        <form class="food-form" id="foodForm">
+          <label class="sr-only" for="foodInput">美食名称</label>
+          <input id="foodInput" type="text" maxlength="18" placeholder="输入美食名称，例如 烤肉">
+          <button class="primary-btn" type="submit">添加美食</button>
+        </form>
+
+        <p class="message" id="message" role="status" aria-live="polite">喵～今天也要好好吃饭呀</p>
+
+        <div class="list-card">
+          <div class="list-title">
+            <span>已加入的小鱼干</span>
+            <strong id="foodCount">0</strong>
+          </div>
+          <ul class="food-list" id="foodList"></ul>
+        </div>
+      </article>
+
+      <article class="panel wheel-panel">
+        <div class="wheel-stage">
+          <div class="pointer" aria-hidden="true">
+            <span class="pointer-paw">🐾</span>
+          </div>
+          <canvas id="wheelCanvas" width="640" height="640" aria-label="美食转盘"></canvas>
+          <button class="center-cat" id="spinButton" type="button" aria-label="开始转盘">
+            <span class="center-paw">🐾</span>
+            <span>开转</span>
+          </button>
+        </div>
+
+        <button class="spin-btn" id="spinButtonBottom" type="button">开始转盘</button>
+        <div class="result-box" id="resultBox">猫猫正在等你的美食名单喵～</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
